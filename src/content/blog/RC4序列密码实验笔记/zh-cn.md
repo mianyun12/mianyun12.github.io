@@ -6,7 +6,7 @@ author: 眠云
 slugId: rc4-stream-cipher-notes
 image: "./cover-ai.webp"
 tags: ["密码学", "序列密码", "RC4"]
-category: "课程笔记"
+category: "密码学引论"
 draft: false
 ---
 

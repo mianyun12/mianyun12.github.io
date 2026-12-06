@@ -6,7 +6,7 @@ author: 眠云
 slugId: rsa-lab-notes
 image: "./cover-ai.webp"
 tags: ["密码学", "RSA", "数字签名"]
-category: "课程笔记"
+category: "密码学引论"
 draft: false
 ---
 

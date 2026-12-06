@@ -6,7 +6,7 @@ author: 眠云
 slugId: block-cipher-modes-notes
 image: "./cover-ai.webp"
 tags: ["密码学", "课程心得", "分组密码"]
-category: "课程笔记"
+category: "密码学引论"
 draft: false
 ---
 
